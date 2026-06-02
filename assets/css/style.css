@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 18px; 
+    background-color: lightblue;
+}
+
+/* ===================================================
+   1. ESTILOS BASE: PENSADOS PARA MÓVIL (Por defecto)
+   =================================================== */
+
+.container-fluid {
+    background-color: #ab7571;    
+}
+.brand-img{
+    width: 40%; /* Un poco más grande en móvil para que se vea bien */
+    margin: 0.5rem 2rem;  /* Quitamos los márgenes exagerados de escritorio */
+    border-radius: 1rem;
+}
+
+li{
+    font-weight: bold;
+   margin: 0 1rem; /* Espaciado equilibrado para los lados */
+}
+
+main{
+    width: 100%;
+    text-align: center;
+}
+
+main h1, main h2{
+    margin: 1.5rem 0;
+    color: red;
+    text-align: center;
+}
+main p{
+    text-align: center;
+}
+.imagen-sitio{
+    width: 100%;       /* Ocupa el ancho del móvil */
+    max-width: 400px;  /* Pero que no pase de 400px si se estira */
+    height: auto;      /* Mantiene la proporción de la foto sin deformar */
+    margin: auto;
+    display: block;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column; 
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.contenedor-article{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-right: 0; /* Quitamos el margen derecho para que no aplaste el texto */
+}
+
+.contenedor-article h2{
+    margin-bottom: 0.5rem;
+}
+
+.contenedor-article p{
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+article{
+  margin-bottom: 1rem; 
+}
+
+aside{
+    text-align: left;
+}
+
+aside h3{
+    text-align: center;
+    padding: 1rem;
+}
+
+aside a {
+  text-decoration: none;
+  line-height: 1.5rem;  
+}
+
+aside li {
+  margin-left: 1rem;
+  margin-bottom: 1.5rem; 
+}
+#btnTop{
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    padding: 10px 14px;
+    border-radius: 5rem;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+
+
+@media (min-width: 576px) { /* tablet chico */ 
+    header {
+        flex-direction: row;            /* Ponemos la foto y el menú de lado a lado */
+        justify-content: space-between; /* Empuja la foto a la izquierda y el menú a la derecha */
+        width: 100%;
+        padding: 1rem 2rem;             /* Un poco de espacio a los lados para que no toquen el borde */
+    }
+
+    .brand img {
+        width: 120px; /* Ajusta este tamaño si quieres la foto un poco más grande o pequeña */
+        margin: 0;    /* Quitamos los márgenes para que se alinee bien */
+    }
+}
+
+
+@media (min-width: 992px) { /*desktop */ 
+    .contenedor{
+        display: grid;
+        grid-template-columns: 70% 30%;
+        align-items: start;
+        gap: 2rem;
+        padding: 3rem;
+    }
+    .contenedor-article{
+        margin-right: 5rem;
+    }
+    .contenedor-article h2{
+     text-align: left;
+    }
+    aside{
+    margin-right: 1rem;
+    text-align: justify;
+}
+
+
+}
